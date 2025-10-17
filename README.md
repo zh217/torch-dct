@@ -23,6 +23,15 @@ The following are currently implemented:
 * 2-D DCT-II and its inverse (which is a scaled DCT-III)
 * 3-D DCT-II and its inverse (which is a scaled DCT-III)
 
+From now on, DST is also supported, for type-II DST and type-III DST, a reference could be found in the paper by [Xuancheng Shao and Steven G. Johnson](https://arxiv.org/pdf/cs/0703150).
+
+The following are currently implemented:
+
+* 1-D DST-I and its inverse (which is a scaled DST-I)
+* 1-D DST-II and its inverse (which is a scaled DST-III)
+* 2-D DST-II and its inverse (which is a scaled DST-III)
+* 3-D DST-II and its inverse (which is a scaled DST-III)
+
 ## Install
 
 ```
